@@ -2,7 +2,7 @@ extends Node2D
 
 @export var birds_queue: Array[PackedScene]
 @export var max_drag_distance: float = 100.0 # Distância máxima que o elástico estica
-@export var launch_force_multiplier: float = 10.0 # Multiplicador da força do tiro
+@export var launch_force_multiplier: float = 20.0 # Multiplicador da força do tiro
 
 @onready var grab_area: Area2D = $GrabArea
 @onready var grab_shape: CollisionShape2D = $GrabArea/CollisionShape2D

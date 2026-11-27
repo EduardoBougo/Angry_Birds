@@ -7,7 +7,9 @@
 friction = 0.7
 rough = true
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_5e2w8"]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_h2yge"]
+radius = 9.565218
+height = 22.608696
 
 [node name="Pig" type="RigidBody2D" unique_id=1746473704]
 physics_material_override = SubResource("PhysicsMaterial_h2yge")
@@ -21,5 +23,6 @@ position = Vector2(0, -3)
 texture = ExtResource("1_faydb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1921328720]
+rotation = 1.5707964
 scale = Vector2(1.15, 1.15)
-shape = SubResource("CircleShape2D_5e2w8")
+shape = SubResource("CapsuleShape2D_h2yge")
