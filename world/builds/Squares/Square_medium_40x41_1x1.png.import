@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tfxptes2bg44"
-path="res://.godot/imported/Planks_small_83x20_1x1.png-550413966e0d0b2142ab0efc9345d526.ctex"
+uid="uid://srjnkvxcw0qs"
+path="res://.godot/imported/Square_medium_40x41_1x1.png-654b9f1fee96c78cd8940e70152299d9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://world/builds/Temp/Planks_small_83x20_1x1.png"
-dest_files=["res://.godot/imported/Planks_small_83x20_1x1.png-550413966e0d0b2142ab0efc9345d526.ctex"]
+source_file="res://world/builds/Squares/Square_medium_40x41_1x1.png"
+dest_files=["res://.godot/imported/Square_medium_40x41_1x1.png-654b9f1fee96c78cd8940e70152299d9.ctex"]
 
 [params]
 

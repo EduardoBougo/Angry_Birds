@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://dbsoh11apykru"]
+
+[ext_resource type="PackedScene" uid="uid://4omhbce2nsta" path="res://materials/block_base.tscn" id="1_f86qs"]
+[ext_resource type="Texture2D" uid="uid://dpnnun4c8mjt3" path="res://world/builds/Planks/Planks_big_203x20_1x1.png" id="2_ds0bn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vk0eq"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(408, 0, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3e53l"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(408, 21, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j5luu"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(408, 42, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fnvh6"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(408, 63, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mim1g"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(0, 0, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hh2d1"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(0, 21, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4pb5"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(0, 42, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s8kwx"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(0, 63, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_whvug"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(204, 0, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4lelm"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(204, 21, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aycvo"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(204, 42, 203, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4qd5"]
+atlas = ExtResource("2_ds0bn")
+region = Rect2(204, 63, 203, 20)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ds0bn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vk0eq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3e53l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j5luu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fnvh6")
+}],
+"loop": 1,
+"name": &"glass",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mim1g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hh2d1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i4pb5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s8kwx")
+}],
+"loop": 1,
+"name": &"stone",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_whvug")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4lelm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aycvo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4qd5")
+}],
+"loop": 1,
+"name": &"wood",
+"speed": 1.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vk0eq"]
+size = Vector2(203, 20)
+
+[node name="PlankBig" unique_id=1064860109 instance=ExtResource("1_f86qs")]
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=684231965]
+sprite_frames = SubResource("SpriteFrames_ds0bn")
+animation = &"wood"
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1244838981]
+shape = SubResource("RectangleShape2D_vk0eq")

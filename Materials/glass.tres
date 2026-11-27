@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BlockMaterial" format=3 uid="uid://cvipjvvm3g5au"]
 
-[ext_resource type="Script" uid="uid://cjn6h5n0xq3l6" path="res://Materials/block_material.gd" id="1_svr6x"]
+[ext_resource type="Script" uid="uid://cjn6h5n0xq3l6" path="res://materials/block_material.gd" id="1_svr6x"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_hufl7"]
 friction = 0.4

@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://bwaniq3udsdc0"]
 
-[ext_resource type="PackedScene" uid="uid://5ped1prhl534" path="res://world/builds/wood/bloco_madeira.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://2vi1g4ku6fb4" path="res://world/builds/Planks/plank_medium.tscn" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://dbsoh11apykru" path="res://world/builds/Planks/plank_big.tscn" id="1_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dbnplx152f27p" path="res://entities/pig/pig.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://046hipkhvn2h" path="res://slingshot.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://uyuci5oy80jc" path="res://world/builds/Planks/plank_small.tscn" id="3_lquwl"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_123ki"]
 distance = -362.0
@@ -34,65 +36,36 @@ shape = SubResource("WorldBoundaryShape2D_mwi3w")
 
 [node name="Blocos" type="Node2D" parent="." unique_id=323107746]
 
-[node name="BlocoMadeira" parent="Blocos" unique_id=1437300026 instance=ExtResource("2_h2yge")]
-position = Vector2(360, 328)
+[node name="PlankBig" parent="Blocos" unique_id=1884944319 instance=ExtResource("1_h2yge")]
+position = Vector2(519, 258)
+rotation = 1.5707964
+material_type = 1
 
-[node name="BlocoMadeira2" parent="Blocos" unique_id=683992703 instance=ExtResource("2_h2yge")]
-position = Vector2(408, 328)
+[node name="PlankBig2" parent="Blocos" unique_id=918127476 instance=ExtResource("1_h2yge")]
+position = Vector2(365, 258)
+rotation = 1.5707964
+material_type = 1
 
-[node name="BlocoMadeira3" parent="Blocos" unique_id=694288206 instance=ExtResource("2_h2yge")]
-position = Vector2(384, 288)
+[node name="PlankBig3" parent="Blocos" unique_id=468189235 instance=ExtResource("1_h2yge")]
+position = Vector2(440, 146)
+
+[node name="PlankMedium" parent="Blocos" unique_id=1064860109 instance=ExtResource("1_1bvp3")]
+position = Vector2(436, 276)
 rotation = 1.5707964
 
-[node name="BlocoMadeira4" parent="Blocos" unique_id=1298321299 instance=ExtResource("2_h2yge")]
-position = Vector2(360, 248)
+[node name="PlankSmall" parent="Blocos" unique_id=2017768929 instance=ExtResource("3_lquwl")]
+position = Vector2(381, 43)
+material_type = 2
 
-[node name="BlocoMadeira5" parent="Blocos" unique_id=1110503388 instance=ExtResource("2_h2yge")]
-position = Vector2(408, 248)
-
-[node name="BlocoMadeira6" parent="Blocos" unique_id=2066020637 instance=ExtResource("2_h2yge")]
-position = Vector2(384, 208)
+[node name="PlankSmall2" parent="Blocos" unique_id=1866917038 instance=ExtResource("3_lquwl")]
+position = Vector2(349, 94)
 rotation = 1.5707964
+material_type = 2
 
-[node name="BlocoMadeira7" parent="Blocos" unique_id=378817310 instance=ExtResource("2_h2yge")]
-position = Vector2(360, 168)
-
-[node name="BlocoMadeira8" parent="Blocos" unique_id=1075076105 instance=ExtResource("2_h2yge")]
-position = Vector2(408, 168)
-
-[node name="BlocoMadeira9" parent="Blocos" unique_id=375714144 instance=ExtResource("2_h2yge")]
-position = Vector2(384, 128)
+[node name="PlankSmall3" parent="Blocos" unique_id=62046346 instance=ExtResource("3_lquwl")]
+position = Vector2(413, 94)
 rotation = 1.5707964
-
-[node name="BlocoMadeira10" parent="Blocos" unique_id=258158650 instance=ExtResource("2_h2yge")]
-position = Vector2(493, 328)
-
-[node name="BlocoMadeira11" parent="Blocos" unique_id=2138630551 instance=ExtResource("2_h2yge")]
-position = Vector2(541, 328)
-
-[node name="BlocoMadeira12" parent="Blocos" unique_id=103808628 instance=ExtResource("2_h2yge")]
-position = Vector2(517, 288)
-rotation = 1.5707964
-
-[node name="BlocoMadeira13" parent="Blocos" unique_id=404608379 instance=ExtResource("2_h2yge")]
-position = Vector2(493, 248)
-
-[node name="BlocoMadeira14" parent="Blocos" unique_id=1735005715 instance=ExtResource("2_h2yge")]
-position = Vector2(541, 248)
-
-[node name="BlocoMadeira15" parent="Blocos" unique_id=1220500570 instance=ExtResource("2_h2yge")]
-position = Vector2(517, 208)
-rotation = 1.5707964
-
-[node name="BlocoMadeira16" parent="Blocos" unique_id=355623467 instance=ExtResource("2_h2yge")]
-position = Vector2(493, 168)
-
-[node name="BlocoMadeira17" parent="Blocos" unique_id=1802538969 instance=ExtResource("2_h2yge")]
-position = Vector2(541, 168)
-
-[node name="BlocoMadeira18" parent="Blocos" unique_id=552344576 instance=ExtResource("2_h2yge")]
-position = Vector2(517, 128)
-rotation = 1.5707964
+material_type = 2
 
 [node name="Slingshot" parent="." unique_id=510922535 instance=ExtResource("3_h2yge")]
 position = Vector2(79, 296)
@@ -100,7 +73,7 @@ position = Vector2(79, 296)
 [node name="Porcos" type="Node2D" parent="." unique_id=1037447537]
 
 [node name="Pig" parent="Porcos" unique_id=1746473704 instance=ExtResource("3_1bvp3")]
-position = Vector2(384, 109)
+position = Vector2(382, 124)
 
 [node name="Pig2" parent="Porcos" unique_id=824246425 instance=ExtResource("3_1bvp3")]
-position = Vector2(517, 109)
+position = Vector2(518, 124)

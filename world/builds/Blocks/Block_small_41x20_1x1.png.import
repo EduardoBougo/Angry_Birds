@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://srjnkvxcw0qs"
-path="res://.godot/imported/Square_medium_40x41_1x1.png-5e1c6ddf90f2a7d4833e214a13157f97.ctex"
+uid="uid://c5cf0gjnyq872"
+path="res://.godot/imported/Block_small_41x20_1x1.png-782c33121d04ee3e39c5a071f36df530.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://world/builds/Temp/Square_medium_40x41_1x1.png"
-dest_files=["res://.godot/imported/Square_medium_40x41_1x1.png-5e1c6ddf90f2a7d4833e214a13157f97.ctex"]
+source_file="res://world/builds/Blocks/Block_small_41x20_1x1.png"
+dest_files=["res://.godot/imported/Block_small_41x20_1x1.png-782c33121d04ee3e39c5a071f36df530.ctex"]
 
 [params]
 

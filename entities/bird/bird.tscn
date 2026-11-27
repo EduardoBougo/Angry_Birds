@@ -26,3 +26,6 @@ texture = ExtResource("1_dnx6o")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=899982293]
 scale = Vector2(1.25, 1.25)
 shape = SubResource("CircleShape2D_5e2w8")
+
+[node name="camera_passaro" type="Camera2D" parent="." unique_id=1205277107]
+enabled = false
