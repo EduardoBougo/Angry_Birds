@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://4omhbce2nsta"]
+
+[node name="BlockBase" type="RigidBody2D" unique_id=1064860109]
+contact_monitor = true
+max_contacts_reported = 4
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=684231965]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1244838981]

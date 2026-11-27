@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqujyhrb2bn5a"
-path="res://.godot/imported/toppng.com-angry-birds-blocks-angry-birds-block-1019x1009.png-68b26d2a69125c667d0a5823a8bc6c87.ctex"
+uid="uid://dpnnun4c8mjt3"
+path="res://.godot/imported/Planks_big_203x20_1x1.png-d62237a669e35d111014425dd976edec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://world/builds/toppng.com-angry-birds-blocks-angry-birds-block-1019x1009.png"
-dest_files=["res://.godot/imported/toppng.com-angry-birds-blocks-angry-birds-block-1019x1009.png-68b26d2a69125c667d0a5823a8bc6c87.ctex"]
+source_file="res://world/builds/Temp/Planks_big_203x20_1x1.png"
+dest_files=["res://.godot/imported/Planks_big_203x20_1x1.png-d62237a669e35d111014425dd976edec.ctex"]
 
 [params]
 

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="BlockMaterial" format=3 uid="uid://cy4h3ycyr38lq"]
+
+[ext_resource type="Script" uid="uid://cjn6h5n0xq3l6" path="res://Materials/block_material.gd" id="1_rmgnc"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cnwt6"]
+friction = 0.65
+
+[resource]
+script = ExtResource("1_rmgnc")
+density = 1.2
+physics_material = SubResource("PhysicsMaterial_cnwt6")
+metadata/_custom_type_script = "uid://cjn6h5n0xq3l6"

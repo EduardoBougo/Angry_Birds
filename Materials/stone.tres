@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BlockMaterial" format=3 uid="uid://bybv1wwbxb3nu"]
+
+[ext_resource type="Script" uid="uid://cjn6h5n0xq3l6" path="res://Materials/block_material.gd" id="1_ivouk"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_52g7l"]
+friction = 0.8
+
+[resource]
+script = ExtResource("1_ivouk")
+material_name = &"stone"
+max_health = 3200.0
+damage_threshold = 500.0
+density = 2.2
+physics_material = SubResource("PhysicsMaterial_52g7l")
+metadata/_custom_type_script = "uid://cjn6h5n0xq3l6"

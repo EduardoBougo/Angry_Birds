@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BlockMaterial" format=3 uid="uid://cvipjvvm3g5au"]
+
+[ext_resource type="Script" uid="uid://cjn6h5n0xq3l6" path="res://Materials/block_material.gd" id="1_svr6x"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_hufl7"]
+friction = 0.4
+
+[resource]
+script = ExtResource("1_svr6x")
+material_name = &"glass"
+max_health = 600.0
+damage_threshold = 150.0
+density = 0.7
+physics_material = SubResource("PhysicsMaterial_hufl7")
+metadata/_custom_type_script = "uid://cjn6h5n0xq3l6"
