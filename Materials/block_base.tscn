@@ -7,6 +7,6 @@ contact_monitor = true
 max_contacts_reported = 4
 script = ExtResource("1_u7yjj")
 
-[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=1031837854]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1031837854]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1244838981]
